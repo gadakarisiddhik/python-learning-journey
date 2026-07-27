@@ -4,7 +4,7 @@ Author: Siddik Imran Gadkari
 Date: 27 July 2026
 
 Description:
-This program demonstrates the use of While Loop in Python.
+This program demonstrates the use of Break Statement in Python.
 """
 
 """
