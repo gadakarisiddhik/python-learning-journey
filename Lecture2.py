@@ -89,3 +89,19 @@
 
 # set = {9, 9.0}
 # print(set)
+
+list = [1,4,55,6678,55,4164,112,54,22,12,45,100,15,45,68,77]
+for val in list:
+    print(val)
+print("\n")
+
+tuple = (1,4,55,6678,55,4164,112,54,22,12,45,100,15,45,68,77)
+idx = 0
+key = int(input("Enter you want to find no: "))
+for val in tuple:
+    idx += 1
+    if (key == val):
+        print(key,"is found at",idx-1,"position")
+        break
+    else:
+        print("Founding......")

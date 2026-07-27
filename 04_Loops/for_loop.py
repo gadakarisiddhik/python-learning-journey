@@ -37,3 +37,27 @@ info = {
 for val in info:
     print(val)
 
+print("\n")
+
+# range function range(Start?,Stop,Step?), Starting values and Step is optional but stop is not
+print(range(5)) #o/p : range(0, 5)
+
+# range(stop)
+
+for i in range(10):
+    print(i)
+
+print("\n")
+
+# range(start?,stop)
+
+no = int(input("Enter no: "))
+for i in range(1,11):
+    print(no,"*",i,"=",no*i)
+
+print("\n")
+
+# range(start?,stop,step?)
+
+for i in range(2,100,2):
+    print(i)
