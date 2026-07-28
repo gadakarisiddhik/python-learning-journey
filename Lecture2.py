@@ -90,18 +90,44 @@
 # set = {9, 9.0}
 # print(set)
 
-list = [1,4,55,6678,55,4164,112,54,22,12,45,100,15,45,68,77]
-for val in list:
-    print(val)
-print("\n")
+# list = [1,4,55,6678,55,4164,112,54,22,12,45,100,15,45,68,77]
+# for val in list:
+#     print(val)
+# print("\n")
 
-tuple = (1,4,55,6678,55,4164,112,54,22,12,45,100,15,45,68,77)
-idx = 0
-key = int(input("Enter you want to find no: "))
-for val in tuple:
-    idx += 1
-    if (key == val):
-        print(key,"is found at",idx-1,"position")
-        break
-    else:
-        print("Founding......")
+# tuple = (1,4,55,6678,55,4164,112,54,22,12,45,100,15,45,68,77)
+# idx = 0
+# key = int(input("Enter you want to find no: "))
+# for val in tuple:
+#     idx += 1
+#     if (key == val):
+#         print(key,"is found at",idx-1,"position")
+#         break
+#     else:
+#         print("Founding......")
+
+# for i in range(100,0,-1):
+#     print(i)
+
+# print("\n")
+
+# no = int(input("Enter no for creat table: "))
+# for i in range(1,11):
+#     print(no,"*",i,"=",i*no)
+
+# n = int(input("Enter no: "))
+# i = 1
+# sum = 0
+# while (i <= n):
+#     sum += i
+#     i += 1
+# print("Sum:",sum)
+
+# print("\n")
+
+n = int(input("Enter no: "))
+fact = 1
+for i in range(1,n+1):
+    fact *= i
+
+print(n,"Factorial is:",fact)
