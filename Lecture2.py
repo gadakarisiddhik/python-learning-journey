@@ -152,3 +152,49 @@
 # list = ["Banana","Litchi","Apple"]
 
 # show(list,idx)
+
+# file = open("Practice.txt","r")
+# data = file.read()
+# new_data = data.replace("python","C++")
+# print(new_data)
+# file.close()
+
+# file = open("D:\\python-learning-journey\\11_File_Handling\\Practice.txt","w")
+# file.write(new_data)
+# file.close()
+
+# with open("D:\\python-learning-journey\\11_File_Handling\\Practice.txt","r") as file:
+#     data = file.read()
+#     word = "learning"
+#     if (data.find(word)) != -1:
+#         print("Found")
+#     else:
+#         print("not found")
+
+# def read_line(word):
+#     # word = "everyon"
+#     data = True
+#     line_no = 1 
+#     with open("D:\\python-learning-journey\\11_File_Handling\\Practice.txt","r") as file:
+#         while data :
+#             data = file.readline()
+#             if(word in data):
+#                 print(word,"Founded at line no:",line_no)
+#                 return
+#             line_no += 1
+#     return -1
+
+
+# word = input("Enter Check Word: ")
+# read_line(word)
+
+with open("D:\\python-learning-journey\\11_File_Handling\\Practice.txt","r") as file:
+    data = file.read()
+    counter = 0
+    num = data.split(",")
+    print(num)
+    for val in num:
+        if (int(val) % 2 == 0):
+            counter += 1
+
+    print(counter)
