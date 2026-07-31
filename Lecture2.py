@@ -125,9 +125,30 @@
 
 # print("\n")
 
-n = int(input("Enter no: "))
-fact = 1
-for i in range(1,n+1):
-    fact *= i
+# n = int(input("Enter no: "))
+# fact = 1
+# for i in range(1,n+1):
+#     fact *= i
 
-print(n,"Factorial is:",fact)
+# print(n,"Factorial is:",fact)
+
+# def cal_sum(n):
+#     if n == 0:
+#         return 0
+#     return cal_sum(n-1) + n
+
+
+# n = int(input("Enter no: "))
+# sum = cal_sum(n)
+# print(sum)
+
+# def show(list,idx):
+#     if idx == len(list):
+#         return
+#     print(list[idx])
+#     show(list,idx+1)
+
+# idx = 0 
+# list = ["Banana","Litchi","Apple"]
+
+# show(list,idx)
