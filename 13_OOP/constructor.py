@@ -97,7 +97,7 @@ s1 = Print_avg(name,sub1,sub2,sub3)
 s1.get_avg()
 print("\n")
 
-#Static Methods , Static methods that don't use self parameter (Worl at class level)
+#Static Methods , Static methods that don't use self parameter (Work at class level)
 class Static:
 
     @staticmethod # this is used for create static methods
