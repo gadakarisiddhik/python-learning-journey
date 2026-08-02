@@ -1,10 +1,10 @@
 """
-Topic: Public Access
+Topic: Public And Privet Access
 Author: Siddik Imran Gadkari
 Date: 2 Aug 2026
 
 Description:
-This program demonstrates the use of Public Access in Python.
+This program demonstrates the use of Public And Privet Access in Python.
 """
 
 #access is Public
