@@ -6,29 +6,40 @@ Date: 2 Aug 2026
 Description:
 This program demonstrates the use of Inheritance in Python.
 """
-#Creating Inheritance
-
+# #Creating Inheritance and single Inheritance
 class Car:
-
+    
     @staticmethod
     def start():
-        print("Car Started....")
+        print("Started......")
 
     @staticmethod
     def stop():
-        print("Car Stoped!")
+        print("......Stoped")
 
-class Bmw(Car):
+class ToyotaCar(Car):
+    def __init__(self,brand):
+        self.brand = brand
 
-    def __init__(self,name,date):
-        self.name = name
-        self.date = date
+class Fortuner(ToyotaCar):
+    def __init__(self, type):
+        self.type = type
 
-car1 = Bmw("BMW-M4",2020)
-car2 = Bmw("BMW-M5",2019)
+car = Fortuner("Petrol")
+car.start()
 
-print(car1.name)
-print(car1.date)
 
-print("Condition:",car1.start())
-print(car1.stop())
+#Multiple Inheritance
+class A:
+    varA = "Welcome to class A"
+
+class B:
+    varB = "Welcome to class B"
+
+class C(A,B):
+    varC = "Welcome to class C"
+
+c = C()
+print(c.varC)
+print(c.varB)
+print(c.varA)
